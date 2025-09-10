@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <h1>ReFood</h1>        
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="ulasan.html">Ulasan</a>
+            <a href="about.html">Tentang Kami</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="content">
+            <form class="search">
+                <input type="search" name="q" placeholder="Cari sesuatu...">
+                <button type="submit">Cari</button>
+            </form>
+            <h3><u>Apa itu ReFood?</u></h3>
+            <p class="keterangan">
+                Website yang berisi ulasan atau review jenis-jenis kuliner, seperti 
+                <strong>makanan, minuman, ataupun snack</strong> dari berbagai restoran.
+                <br>Pengguna juga dapat melihat review dari pengguna lainnya. 
+                Website ini bertujuan untuk memudahkan pengguna yang ingin 
+                <u>mencari referensi makanan</u>.
+            </p>
+        </div>
+
+        <section class="highlight">
+            <hr>
+            <h2>Highlight Review</h2>
+            <h4>Ayo lihat review yang ada <em>sekarang juga!</em> Pilih kategori disini.</h4>
+
+            <div class="category-bar">
+                <button class="active" onclick="filterCategory(event,'all')">Semua</button>
+                <button onclick="filterCategory(event, 'makanan')">Makanan</button>
+                <button onclick="filterCategory(event, 'minuman')">Minuman</button>
+                <button onclick="filterCategory(event, 'snack')">Snack</button>
+            </div>
+
+            <div class="container">
+                <div class="card" data-category="makanan">
+                    <img src="assets/makanan.jpeg" alt="Gambar nasi katsu">
+                    <h5>Makanan</h5>
+                    <p>Deskripsi Review</p>
+                </div>
+
+                <div class="card" data-category="snack">
+                    <img src="assets/snack.jpeg" alt="Gambar cimol">
+                    <h5>Snack</h5>
+                    <p>Deskripsi Review</p>
+                </div>
+
+                <div class="card" data-category="makanan">
+                    <img src="assets/minuman.jpeg" alt="Gambar jus jeruk nipis">
+                    <h5>Minuman</h5>
+                    <p>Deskripsi Review</p>
+                </div>
+
+                <div class="card" data-category="snack">
+                    <img src="assets/snack2.jpg" alt="Gambar snack udang">
+                    <h5>Snack</h5>
+                    <p>Deskripsi Review</p>
+                </div>
+            </div>
+
+            <div class="ads">
+                <h6>Ads</h6>
+                <video controls width="600">
+                    <source src="assets/video.mp4" type="video/mp4">
+                </video><br>
+                <audio src="assets/audio.mp3" controls></audio>
+            </div>
+            <hr>
+        </section>
+
+        <section>
+            <h2>Tulis Review</h2>
+            <h4>Kirim review kamu untuk membantu banyak orang!</h4>
+            
+            <form class="review" id="review" action="" method="post" enctype="multipart/form-data">
+                <div class="form">
+                    <label for="kategori">Kategori apa yang ingin kamu ulas?</label><br>
+                    <select id="kategori" name="kategori">
+                        <option value="makanan">Makanan</option>
+                        <option value="minuman">Minuman</option>
+                        <option value="snack">Snack</option>
+                    </select><br>
+                </div>
+
+                <div class="form">
+                    <label for="nama">Apa namanya?</label><br>
+                    <input type="text" id="nama" name="nama"><br>
+                </div>
+
+                <div class="form">
+                    <label for="rate">Berapa penilaianmu?</label><br>
+                    <input type="number" id="rate" name="rate"><br>
+                </div>
+
+                <div class="form">
+                    <label for="tanggal">Kapan kamu memakannya?</label><br>
+                    <input type="date" id="tanggal" name="tanggal"><br>
+                </div>
+
+                <div class="form">
+                    <label for="ulasan">Bagaimana ulasanmu?</label><br>
+                    <textarea id="ulasan" name="ulasan" rows="4" cols="50"></textarea><br>
+                </div>
+
+                <div class="form">
+                    <label for="foto">Tambahkan foto</label><br>
+                    <input type="file" id="foto" name="foto" accept="image/*"><br>
+                </div>
+
+                <button type="submit">Kirim ulasan</button>
+            </form>
+
+            <aside>
+                <h4>Tips Menulis</h4>
+                <p>Gunakan kata-kata deskriptif, misalnya gurih, creamy, segar, dan sebagainya.</p>
+            </aside>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 <b>Shilvia Diva Pertiwi.</b> All Rights Reserved.
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
